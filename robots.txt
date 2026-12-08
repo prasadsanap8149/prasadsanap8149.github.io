@@ -11,7 +11,7 @@ Disallow: /.gitignore
 Crawl-delay: 0
 
 # Sitemaps
-Sitemap: https://prasadsanap.github.io/sitemap.xml
+Sitemap: https://prasadsanap8149.github.io/sitemap.xml
 
 # Comments for search engines
 # This portfolio is hosted on GitHub Pages

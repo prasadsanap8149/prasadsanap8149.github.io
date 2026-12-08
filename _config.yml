@@ -5,9 +5,9 @@ show_downloads: false
 google_analytics: false
 
 # Site settings
-url: "https://prasadsanap.github.io"
+url: "https://prasadsanap8149.github.io"
 baseurl: ""
-repository: "prasadsanap8149/prasadsanap.github.io"
+repository: "prasadsanap8149/prasadsanap8149.github.io"
 
 # Build settings
 markdown: kramdown
