@@ -173,7 +173,7 @@ STEP 2: Enable GitHub Pages
 STEP 3: Wait & Visit
 ────────────────────
    ⏳ Wait 1-2 minutes for deployment
-   🌐 Visit: https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+   🌐 Visit: https://prasadsanap.github.io/
    
    🎉 YOUR PORTFOLIO IS LIVE!
 
@@ -315,7 +315,7 @@ ONGOING:
 └──────────────────────────────────────────────────────────────────────────────┘
 
 Your Portfolio URL (once deployed):
-   https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+   https://prasadsanap.github.io/
 
 Your Repository:
    https://github.com/prasadsanap8149/prasad-sanap-portfolio

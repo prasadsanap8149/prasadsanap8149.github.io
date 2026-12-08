@@ -363,7 +363,7 @@ Your portfolio is ready when:
 - ✅ All links work properly
 - ✅ No console errors
 - ✅ Deployed to GitHub Pages
-- ✅ Live at https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+- ✅ Live at https://prasadsanap.github.io/
 
 ---
 
@@ -386,7 +386,7 @@ After basic setup, consider:
 **Your Portfolio URL:**
 
 ```
-https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+https://prasadsanap.github.io/
 ```
 
 **Repository:**

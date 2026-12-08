@@ -93,7 +93,7 @@ GitHub will start building and deploying your site. This usually takes 1-2 minut
 Once deployed, your portfolio will be available at:
 
 ```
-https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+https://prasadsanap.github.io/
 ```
 
 Check the GitHub Pages section in Settings for the exact URL.

@@ -110,7 +110,7 @@ git push -u origin main
 3. Select `main` branch as source
 4. Click **Save**
 5. Wait 1-2 minutes
-6. Visit: https://prasadsanap8149.github.io/prasad-sanap-portfolio/
+6. Visit: https://prasadsanap.github.io/
 
 **Your portfolio is now live!** 🎉
 
