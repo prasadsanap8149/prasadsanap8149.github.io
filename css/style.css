@@ -1431,6 +1431,14 @@ section:nth-of-type(odd) {
     font-size: 1.8rem;
     color: var(--primary-color);
     flex-shrink: 0;
+    filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.4));
+    transition: var(--transition);
+}
+
+.contact-method:hover i {
+    color: var(--secondary-color);
+    filter: drop-shadow(0 0 15px rgba(236, 72, 153, 0.5));
+    transform: scale(1.1);
 }
 
 .contact-method h4 {
@@ -1478,6 +1486,16 @@ section:nth-of-type(odd) {
     border-color: var(--primary-color);
     color: white;
     transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 0 20px rgba(99, 102, 241, 0.5);
+}
+
+.contact-social-btn {
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Hero subtitle glow */
+.hero-subtitle {
+    filter: drop-shadow(0 0 8px rgba(99, 102, 241, 0.3));
 }
 
 /* ========================================
